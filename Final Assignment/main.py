@@ -57,7 +57,7 @@ finally:
     #Ending Text and Statistics
     print("GAME STATISTICS")
     print("Total attempts allowed: 5")
-    print("Total attempts used:",totalA)
+    print("Total attempts used:",usedA)
     print("Unused attempts:",totalA-usedA)
     print("Percentage used: ",((usedA/totalA)*100),"%")
     print("Thank you for playing")
